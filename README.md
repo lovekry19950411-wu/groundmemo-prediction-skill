@@ -7,9 +7,21 @@ free previews first and optional x402 paid depth on Base
 
 ## Install
 
-Copy `skills/groundmemo-prediction/` into your agent's skills directory
-(or publish this repo so skill directories can index it). No API key,
-account, or wallet is needed for the free previews.
+Agent Skills CLI (skills.sh directory):
+
+```bash
+npx skills add lovekry19950411-wu/groundmemo-prediction-skill
+```
+
+Claude Code plugin marketplace:
+
+```
+/plugin marketplace add lovekry19950411-wu/groundmemo-prediction-skill
+/plugin install groundmemo-prediction@groundmemo
+```
+
+Or copy `skills/groundmemo-prediction/` into your agent's skills directory.
+No API key, account, or wallet is needed for the free previews.
 
 ## Why embed it
 
